@@ -1,0 +1,3 @@
+Model,Accuracy,Recall,F1
+Logistic Regression,0.5483325947263461,1.0,0.7082878660489079
+Random Forest,1.0,1.0,1.0
