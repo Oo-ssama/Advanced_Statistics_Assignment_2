@@ -7,8 +7,8 @@
 This project applies machine learning to a real-world supply chain dataset containing **180,560 global transactions**.  
 The goal is to build predictive models capable of:
 
-- 🔍 **Detecting fraudulent orders**
-- ⏰ **Predicting late deliveries**
+-  **Detecting fraudulent orders**
+-  **Predicting late deliveries**
 
 The pipeline includes data cleaning, encoding, model training, evaluation, and feature interpretation.
 
@@ -24,7 +24,7 @@ The pipeline includes data cleaning, encoding, model training, evaluation, and f
 
 ---
 
-## 📂 Project Structure  
+##  Project Structure  
 ```
 Advanced_Statistics_Assignment_2/
 │
@@ -47,7 +47,7 @@ Advanced_Statistics_Assignment_2/
 
 ---
 
-## 🚀 How to Run the Project  
+##  How to Run the Project  
 
 ### 1️⃣ Create virtual environment  
 **Mac/Linux**  
@@ -75,7 +75,7 @@ python3 main.py
 
 ---
 
-## 📊 Models Used  
+##  Models Used  
 - **Logistic Regression**  
 - **Random Forest Classifier**
 
@@ -86,19 +86,19 @@ python3 main.py
 
 ---
 
-## 📈 Results Summary  
+##  Results Summary  
 
 ### 🔍 Fraud Detection  
 - Logistic Regression: high accuracy but recall = 0 (fails to detect fraud)  
 - Random Forest: perfect performance (Accuracy = 1.0, Recall = 1.0, F1 = 1.0)
 
-### ⏰ Late Delivery Prediction  
+###  Late Delivery Prediction  
 - Logistic Regression: moderate performance  
 - Random Forest: perfect predictions (1.0 for all metrics)
 
 ---
 
-## 🧠 Business Insights  
+##  Business Insights  
 - Fraud detection must prioritize **recall**.  
 - Random Forest is the best model for both tasks.  
 - Delivery delays depend on shipping mode, distance, and carrier performance.  
@@ -106,7 +106,7 @@ python3 main.py
 
 ---
 
-## 👨‍💻 Technologies Used  
+##  Technologies Used  
 - Python 3  
 - pandas  
 - numpy  
